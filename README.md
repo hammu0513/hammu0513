@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/27857279/README.md)
+[README(1).md](https://github.com/user-attachments/files/27857331/README.1.md)
 # Hi, I'm John Michael V. 👋
 ### @hammu0513 · Android & Web Developer · 🇵🇭 Philippines
 
@@ -47,14 +47,6 @@
 - **Stack:** React · PHP · Node.js · MySQL · HTML/CSS/JS
 - **Type:** Full-Stack Web App
 - **Focus:** Social impact · Accessibility · E-commerce
-
----
-
-## 📊 GitHub Stats
-
-![hammu0513's GitHub stats](https://github-readme-stats.vercel.app/api?username=hammu0513&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hammu0513&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
